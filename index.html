@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Репетитор по математике 5–11 классы</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:'Montserrat',sans-serif;background:#f4f6f8;color:#222}
+nav{position:fixed;top:0;left:0;width:100%;background:#0f1c1f;padding:18px 40px;display:flex;justify-content:space-between;align-items:center;z-index:1000;box-shadow:0 4px 20px rgba(0,0,0,.4)}
+nav .logo{color:#5fd1c3;font-weight:800;font-size:20px;letter-spacing:1px}
+nav ul{display:flex;list-style:none;gap:30px}
+nav ul li a{color:#fff;text-decoration:none;font-weight:600;transition:.3s}
+nav ul li a:hover{color:#5fd1c3}
+section{padding:120px 10% 100px}
+.hero{background:linear-gradient(rgba(10,20,22,.92),rgba(10,20,22,.92)),url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f');background-size:cover;background-position:center;color:#fff;text-align:center;min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center}
+.hero h1{font-size:56px;color:#5fd1c3;margin-bottom:20px}
+.hero p{font-size:20px;max-width:700px;line-height:1.6;margin-bottom:40px}
+.btn{background:#5fd1c3;padding:16px 36px;border:none;border-radius:40px;font-weight:700;font-size:16px;cursor:pointer;transition:.3s}
+.btn:hover{background:#49b3a6;transform:scale(1.05)}
+.about{background:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:60px}
+.about img{width:380px;border-radius:20px;box-shadow:0 20px 40px rgba(0,0,0,.2)}
+.about-text{flex:1}
+.about-text h2{font-size:38px;margin-bottom:20px;color:#0f1c1f}
+.about-text p{line-height:1.7;margin-bottom:20px}
+.highlight{color:#5fd1c3;font-weight:700}
+.advantages{background:#0f1c1f;color:#fff;text-align:center}
+.advantages h2{font-size:40px;margin-bottom:60px;color:#5fd1c3}
+.cards{display:flex;flex-wrap:wrap;justify-content:center;gap:40px}
+.card{background:#152a2e;padding:40px;border-radius:20px;width:280px;transition:.3s;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.card:hover{transform:translateY(-10px)}
+.card h3{color:#5fd1c3;margin-bottom:15px}
+.results{background:#fff;text-align:center}
+.results h2{font-size:38px;margin-bottom:40px}
+.stats{display:flex;justify-content:center;flex-wrap:wrap;gap:60px}
+.stat h3{font-size:42px;color:#5fd1c3}
+.pricing{background:#0f1c1f;color:#fff;text-align:center}
+.pricing h2{font-size:38px;margin-bottom:60px;color:#5fd1c3}
+.price-card{background:#152a2e;padding:40px;border-radius:20px;width:320px;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.price{font-size:36px;color:#5fd1c3;margin:20px 0}
+.parents{background:#fff;text-align:center}
+.gift{background:#5fd1c3;color:#0f1c1f;text-align:center}
+footer{background:#0f1c1f;color:#fff;text-align:center;padding:40px 20px;font-size:14px}
+footer a{color:#5fd1c3;text-decoration:none;display:block;margin:5px 0}
+@media(max-width:900px){.about{flex-direction:column;text-align:center}.about img{width:100%;max-width:400px}.hero h1{font-size:38px}}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo">МАТЕМАТИКА 5–11</div>
+<ul>
+<li><a href="#hero">Главная</a></li>
+<li><a href="#about">Обо мне</a></li>
+<li><a href="#pricing">Стоимость</a></li>
+<li><a href="#parents">Родителям</a></li>
+<li><a href="#contact">Контакты</a></li>
+</ul>
+</nav>
+<section class="hero" id="hero">
+<h1>РЕПЕТИТОР ПО МАТЕМАТИКЕ</h1>
+<p>Помогаю ученикам 5–11 классов уверенно понимать математику и сдавать ОГЭ и ЕГЭ на высокий балл без стресса.</p>
+<button class="btn">Записаться на пробное занятие</button>
+</section>
+<section class="about" id="about">
+<img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e" alt="Репетитор">
+<div class="about-text">
+<h2>Меня зовут <span class="highlight">Ольга Козырева</span></h2>
+<p>Я репетитор по математике с большим опытом подготовки к экзаменам. Работаю системно: закрываем пробелы, отрабатываем задания формата экзамена и учимся думать.</p>
+<p><span class="highlight">Моя цель</span> — высокий результат ученика и его уверенность на экзамене.</p>
+<button class="btn">Хочу заниматься</button>
+</div>
+</section>
+<section class="pricing" id="pricing">
+<h2>Сколько это стоит</h2>
+<div class="cards">
+<div class="price-card">
+<h3>Тариф «Хочу сдать ЕГЭ»</h3>
+<p>Подготовка к профильному и базовому уровню</p>
+<div class="price">от 2000 ₽ / занятие</div>
+<p>Индивидуальный план, пробники каждый месяц, разбор сложных задач</p>
+<button class="btn">Выбрать тариф</button>
+</div>
+<div class="price-card">
+<h3>Тариф «Хочу сдать ОГЭ»</h3>
+<p>Полная подготовка к экзамену 9 класса</p>
+<div class="price">от 1800 ₽ / занятие</div>
+<p>Разбор всех типов заданий, тренировка оформления, контроль прогресса</p>
+<button class="btn">Выбрать тариф</button>
+</div>
+</div>
+</section>
+<section class="parents" id="parents">
+<h2>Эффективность моей методики</h2>
+<p>Для родителей я предоставляю регулярную обратную связь и отчёт о прогрессе ученика. Каждую неделю фиксируем рост результатов, работаем по чёткому плану и системно готовимся к экзамену.</p>
+<p><strong>Результат — это не случайность, а выстроенная стратегия подготовки.</strong></p>
+</section>
+<section class="gift">
+<h2>Бонус каждому ученику</h2>
+<p>Каждому ученику я дарю подробную инструкцию по ключевым моментам на экзамене: оформление, стратегия распределения времени и частые ошибки.</p>
+</section>
+<section class="contact" id="contact" style="background:#fff;text-align:center">
+<h2>Готовы начать?</h2>
+<p>Запишитесь на пробное занятие и получите план подготовки.</p>
+<button class="btn">Связаться со мной</button>
+</section>
+<footer>
+<p>© 2026 Репетитор по математике 5–11 классы</p>
+<a href="#">Договор-оферта</a>
+<a href="#">Политика конфиденциальности</a>
+<a href="#">Согласие на обработку персональных данных</a>
+<a href="#">Пользовательское соглашение</a>
+</footer>
+</body>
+</html>
